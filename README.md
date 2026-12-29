@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 💠 Bagus Jaya Saktiawan
+# 💠 Mas Miku Kirei
 
 ### Cybersecurity Student • SIEM Project Developer • Linux Enthusiast
 
@@ -20,9 +20,9 @@
 
 ## 💠 About Me
 
-Hi, I'm **Bagus Jaya Saktiawan** (*MikuKirei555*).
+Hi, I'm **Mas Miku Kirei** (*MikuKirei555*).
 
-🎓 Cybersecurity Student at **Politeknik Negeri Batam**
+🎓 Cybersecurity Student at **University in Indonesia**
 
 💡 I enjoy designing ideas, planning systems, and turning concepts into practical projects.
 
@@ -130,7 +130,7 @@ Personal learning environment focused on:
 
 GitHub: **@MikuKirei555**
 
-🎓 Politeknik Negeri Batam
+🎓 University In Indonesia
 
 ---
 
