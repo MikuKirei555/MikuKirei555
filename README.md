@@ -136,8 +136,7 @@ GitHub: **@MikuKirei555**
 
 ## ⚖️ Ownership
 
-Copyright © 2026 Bagus Jaya Saktiawan
-
+Copyright © 2026 Mas Miku KIrei
 All Rights Reserved.
 
 ---
